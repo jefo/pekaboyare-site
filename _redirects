@@ -1,0 +1,27 @@
+# Настоящие 301-редиректы (Cloudflare Pages / Netlify).
+# Генерируется scripts/emit-redirects.mjs — не редактировать вручную.
+
+# 1. Все варианты хоста → канонический https://pekaboyare.ru
+http://pekaboyare.ru/*    https://pekaboyare.ru/:splat    301
+http://www.pekaboyare.ru/*    https://pekaboyare.ru/:splat    301
+https://www.pekaboyare.ru/*   https://pekaboyare.ru/:splat    301
+
+# 2. Старые адреса страниц → актуальные
+/builds/oasis-node-llm-workstation/    /builds/silent-llm-workstation/    301
+/reviews/rtx-4060-ti-16gb/    /gpu/rtx-4060-ti-16gb-llm/    301
+/reviews/7800x3d-vs-14700k/    /compare/ryzen-7-7800x3d-vs-core-i7-14700k/    301
+/reviews/combo-225f-b860/    /builds/msi-b860-for-core-ultra-5-225f/    301
+/reviews/rational-flagship-1440p/    /builds/ryzen-7-9700x-rtx-5080-1440p/    301
+/reviews/razbor-pk-s-marketpleysa-za-75k/    /investigations/marketplace-pc-teardown/    301
+/reviews/rx-9050-editorial/    /gpu/radeon-rx-9050-review/    301
+/reviews/msi-b860-gaming-plus-wifi-review/    /builds/msi-b860-for-core-ultra-5-225f/    301
+/reviews/asrock-b860m-pro-rs-225f/    /builds/asrock-b860m-pro-rs-225f/    301
+/articles/ddr5-trefi-trfc-mechanics/    /articles/how-ddr5-trefi-works/    301
+/articles/dram-refresh-trefi/    /articles/how-ddr5-trefi-works/    301
+/articles/frametime-1-percent-low-fps/    /articles/how-frametime-works/    301
+/articles/frametime-85-vs-144/    /articles/how-frametime-works/    301
+/cases/oasis-node/    /builds/silent-llm-workstation/    301
+/compare/7800x3d-vs-14700k/    /compare/ryzen-7-7800x3d-vs-core-i7-14700k/    301
+/guides/ddr5-trefi-trfc-tuning/    /articles/how-ddr5-trefi-works/    301
+/guides/frametime-1-percent-low/    /articles/how-frametime-works/    301
+/investigations/pc-marketplace-75k/    /investigations/marketplace-pc-teardown/    301
